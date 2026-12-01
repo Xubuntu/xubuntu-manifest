@@ -1648,7 +1648,7 @@ rhythmbox-plugins	3.4.7-2ubuntu6
 ristretto	0.13.1-1build2
 rpcsvc-proto	1.4.2-0ubuntu7
 rsync	3.2.7-1ubuntu1.5
-rsyslog	8.2312.0-3ubuntu9.4
+rsyslog	8.2312.0-3ubuntu9.5
 rtkit	0.13-5build1
 samba-libs:amd64	2:4.19.5+dfsg-4ubuntu9.8
 sane-airscan	0.99.29-0ubuntu4
