@@ -1686,7 +1686,7 @@ rhythmbox-plugins	3.4.9-3ubuntu3
 ristretto	0.13.4-1
 rpcsvc-proto	1.4.3-1build1
 rsync	3.4.1+ds1-7ubuntu0.3
-rsyslog	8.2512.0-1ubuntu4.2
+rsyslog	8.2512.0-1ubuntu4.3
 rtkit	0.14-1ubuntu0.1
 rust-coreutils	0.10.0-1ubuntu2~26.04.1
 samba-libs:amd64	2:4.23.6+dfsg-1ubuntu2.2

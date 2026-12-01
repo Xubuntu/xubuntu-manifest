@@ -1170,7 +1170,7 @@ readline-common	8.3-4
 rfkill	2.41.3-3ubuntu2.2
 rpcsvc-proto	1.4.3-1build1
 rsync	3.4.1+ds1-7ubuntu0.3
-rsyslog	8.2512.0-1ubuntu4.2
+rsyslog	8.2512.0-1ubuntu4.3
 rtkit	0.14-1ubuntu0.1
 rust-coreutils	0.10.0-1ubuntu2~26.04.1
 sane-airscan	0.99.36-2ubuntu1
