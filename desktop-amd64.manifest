@@ -63,7 +63,7 @@ build-essential	12.12ubuntu2.26.04.2
 busybox-initramfs	1:1.37.0-7ubuntu1
 busybox-static	1:1.37.0-7ubuntu1
 bzip2	1.0.8-6ubuntu0.1
-ca-certificates	20260816ubuntu0.26.04.2
+ca-certificates	20261130ubuntu0.26.04.1
 casper	26.04.2
 catfish	4.20.0-2
 chrony	4.8-2ubuntu1
@@ -293,10 +293,10 @@ grub-pc-bin	2.14-2ubuntu2.1
 grub2-common	2.14-2ubuntu2.1
 gsettings-desktop-schemas	50.0-1ubuntu2
 gstreamer1.0-gl:amd64	1.28.2-1ubuntu0.3
-gstreamer1.0-gtk3:amd64	1.28.2-2ubuntu0.4
+gstreamer1.0-gtk3:amd64	1.28.2-2ubuntu0.6
 gstreamer1.0-libav:amd64	1.28.2-1
 gstreamer1.0-plugins-base:amd64	1.28.2-1ubuntu0.3
-gstreamer1.0-plugins-good:amd64	1.28.2-2ubuntu0.4
+gstreamer1.0-plugins-good:amd64	1.28.2-2ubuntu0.6
 gstreamer1.0-tools	1.28.2-1ubuntu0.1
 gstreamer1.0-x:amd64	1.28.2-1ubuntu0.3
 gtk-update-icon-cache	4.22.4+ds-0ubuntu0.2
@@ -355,7 +355,7 @@ iso-codes	4.20.1-1
 iucode-tool	2.3.1-3build2
 iw	6.17-1
 jfsutils	1.1.15-7
-jq	1.8.1-4ubuntu2
+jq	1.8.1-4ubuntu2.1
 kbd	2.7.1-2ubuntu2
 keyboard-configuration	1.237ubuntu3.1
 keyutils	1.6.3-6ubuntu3
@@ -644,15 +644,15 @@ libespeak1:amd64	1.48.15+dfsg-4
 libestr0:amd64	0.1.11-2build1
 libetonyek-0.1-1:amd64	0.1.13-2
 libevdev2:amd64	1.13.6+dfsg-1
-libevent-core-2.1-7t64:amd64	2.1.12-stable-10ubuntu0.2
-libevent-extra-2.1-7t64:amd64	2.1.12-stable-10ubuntu0.2
+libevent-core-2.1-7t64:amd64	2.1.12-stable-10ubuntu0.3
+libevent-extra-2.1-7t64:amd64	2.1.12-stable-10ubuntu0.3
 libexception-class-perl	1.45-1
 libexif12:amd64	0.6.25-2ubuntu0.1
 libexiv2-28:amd64	0.28.8+dfsg-1
 libexiv2-data	0.28.8+dfsg-1
 libexo-2-0:amd64	4.20.0-1build1
 libexo-common	4.20.0-1build1
-libexpat1:amd64	2.7.4-1ubuntu0.3
+libexpat1:amd64	2.7.4-1ubuntu0.4
 libext2fs2t64:amd64	1.47.2-3ubuntu4
 libexttextcat-2.0-0:amd64	3.4.7-2
 libexttextcat-data	3.4.7-2
@@ -858,7 +858,7 @@ libjbig2dec0:amd64	0.20-1ubuntu0.26.04.1
 libjemalloc2:amd64	5.3.0-4
 libjpeg-turbo8:amd64	2.1.5-4ubuntu4
 libjpeg8:amd64	8c-2ubuntu12
-libjq1:amd64	1.8.1-4ubuntu2
+libjq1:amd64	1.8.1-4ubuntu2.1
 libjs-mathjax	2.7.9+dfsg-1build1
 libjs-sphinxdoc	8.2.3-12
 libjson-c5:amd64	0.18+ds-3
@@ -1129,9 +1129,9 @@ libsamplerate0:amd64	0.2.2-4build2
 libsane-common	1.4.0-1ubuntu1
 libsane-hpaio:amd64	3.24.4+dfsg0-0ubuntu8.4
 libsane1:amd64	1.4.0-1ubuntu1
-libsasl2-2:amd64	2.1.28+dfsg1-9ubuntu3
-libsasl2-modules:amd64	2.1.28+dfsg1-9ubuntu3
-libsasl2-modules-db:amd64	2.1.28+dfsg1-9ubuntu3
+libsasl2-2:amd64	2.1.28+dfsg1-9ubuntu3.1
+libsasl2-modules:amd64	2.1.28+dfsg1-9ubuntu3.1
+libsasl2-modules-db:amd64	2.1.28+dfsg1-9ubuntu3.1
 libsbc1:amd64	2.1-1build1
 libsdl2-2.0-0:amd64	2.32.10+dfsg-6
 libsdl2-classic:amd64	2.32.10+dfsg-6
@@ -1155,13 +1155,13 @@ libshout3:amd64	2.4.6-1build3
 libsigc++-2.0-0v5:amd64	2.12.1-4build1
 libsigc++-3.0-0:amd64	3.6.0-2build1
 libsimdutf31:amd64	8.0.0-1
-libslang2:amd64	2.3.3-5build1
+libslang2:amd64	2.3.3-5ubuntu0.1
 libsm6:amd64	2:1.2.6-1build1
 libsmartcols1:amd64	2.41.3-3ubuntu2.2
 libsmbclient0:amd64	2:4.23.6+dfsg-1ubuntu2.2
 libsnapd-glib-2-1:amd64	1.72-0ubuntu3
 libsnappy1v5:amd64	1.2.2-2
-libsndfile1:amd64	1.2.2-4
+libsndfile1:amd64	1.2.2-4ubuntu0.26.04.1
 libsnmp-base	5.9.4+dfsg-2ubuntu3.1
 libsnmp40t64:amd64	5.9.4+dfsg-2ubuntu3.1
 libsocket6-perl	0.29-3build4
@@ -1181,7 +1181,7 @@ libspeechd-module0:amd64	0.12.1-2ubuntu1
 libspeechd2:amd64	0.12.1-2ubuntu1
 libspeex1:amd64	1.2.1-3ubuntu0.26.04.1
 libspeexdsp1:amd64	1.2.1-3build1
-libsqlite3-0:amd64	3.46.1-9ubuntu0.4
+libsqlite3-0:amd64	3.46.1-9ubuntu0.5
 libsratom-0-0:amd64	0.6.20-1
 libsrt1.5-gnutls:amd64	1.5.4-3
 libss2:amd64	1.47.2-3ubuntu4
@@ -1685,7 +1685,7 @@ rhythmbox-plugin-alternative-toolbar	0.21.0-1
 rhythmbox-plugins	3.4.9-3ubuntu3
 ristretto	0.13.4-1
 rpcsvc-proto	1.4.3-1build1
-rsync	3.4.1+ds1-7ubuntu0.3
+rsync	3.5.2+ds1-2ubuntu0.26.04.1
 rsyslog	8.2512.0-1ubuntu4.3
 rtkit	0.14-1ubuntu0.1
 rust-coreutils	0.10.0-1ubuntu2~26.04.1
@@ -1898,7 +1898,7 @@ zenity-common	4.2.1-1
 zfs-initramfs	2.4.1-1ubuntu5.1
 zfs-zed	2.4.1-1ubuntu5.1
 zfsutils-linux	2.4.1-1ubuntu5.1
-zip	3.0-15ubuntu3
+zip	3.0-15ubuntu3.1
 zlib1g:amd64	1:1.3.dfsg+really1.3.1-1ubuntu3.2
 zstd	1.5.7+dfsg-3
 snap:core24	stable	2307
