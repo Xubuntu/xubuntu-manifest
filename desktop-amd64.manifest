@@ -54,8 +54,8 @@ bpfcc-tools	0.29.1+ds-1ubuntu7
 bpftrace	0.20.2-1ubuntu4.3
 brltty	6.6-4ubuntu5
 brltty-x11	6.6-4ubuntu5
-bsdextrautils	2.39.3-9ubuntu6.6
-bsdutils	1:2.39.3-9ubuntu6.6
+bsdextrautils	2.39.3-9ubuntu6.7
+bsdutils	1:2.39.3-9ubuntu6.7
 btrfs-progs	6.6.3-1.1build2
 bubblewrap	0.9.0-1ubuntu0.3
 build-essential	12.10ubuntu1
@@ -139,7 +139,7 @@ e2fsprogs-l10n	1.47.0-2.4~exp1ubuntu4.1
 eatmydata	131-1ubuntu1
 ed	1.20.1-1
 efibootmgr	18-1build2
-eject	2.39.3-9ubuntu6.6
+eject	2.39.3-9ubuntu6.7
 elementary-xfce-icon-theme	0.19-1
 emacsen-common	3.0.5
 enchant-2	2.3.3-2build2
@@ -151,7 +151,7 @@ espeak-ng-data:amd64	1.51+dfsg-12build1
 ethtool	1:6.7-1build1
 exo-utils	4.18.0-1build4
 fakeroot	1.33-1
-fdisk	2.39.3-9ubuntu6.6
+fdisk	2.39.3-9ubuntu6.7
 file	1:5.45-3build1
 finalrd	9build1
 findutils	4.9.0-5build1
@@ -416,9 +416,9 @@ libarchive-zip-perl	1.68-1
 libarchive13t64:amd64	3.7.2-2ubuntu0.9
 libargon2-1:amd64	0~20190702+dfsg-4build1
 libasan8:amd64	14.2.0-4ubuntu2~24.04.1
-libasound2-data	1.2.11-1ubuntu0.5
+libasound2-data	1.2.11-1ubuntu0.6
 libasound2-plugins:amd64	1.2.7.1-1ubuntu5
-libasound2t64:amd64	1.2.11-1ubuntu0.5
+libasound2t64:amd64	1.2.11-1ubuntu0.6
 libaspell15:amd64	0.60.8.1-1build1
 libass9:amd64	1:0.17.1-2build1
 libassuan0:amd64	2.5.6-1build1
@@ -429,7 +429,7 @@ libatk1.0-0t64:amd64	2.52.0-1build1
 libatkmm-1.6-1v5:amd64	2.28.4-1build4
 libatm1t64:amd64	1:2.5.1-5.1build1
 libatomic1:amd64	14.2.0-4ubuntu2~24.04.1
-libatopology2t64:amd64	1.2.11-1ubuntu0.5
+libatopology2t64:amd64	1.2.11-1ubuntu0.6
 libatrildocument3t64	1.26.2-3build2
 libatrilview3t64	1.26.2-3build2
 libatspi2.0-0t64:amd64	2.52.0-1build1
@@ -458,7 +458,7 @@ libbdplus0:amd64	0.2.0-3build1
 libberkeleydb-perl:amd64	0.64-2build4
 libbinutils:amd64	2.42-4ubuntu2.11
 libblas3:amd64	3.12.0-3build1.1
-libblkid1:amd64	2.39.3-9ubuntu6.6
+libblkid1:amd64	2.39.3-9ubuntu6.7
 libblockdev-crypto3:amd64	3.1.1-1ubuntu0.1
 libblockdev-fs3:amd64	3.1.1-1ubuntu0.1
 libblockdev-loop3:amd64	3.1.1-1ubuntu0.1
@@ -613,7 +613,7 @@ libelf1t64:amd64	0.190-1.1ubuntu0.2
 libemail-address-xs-perl	1.05-1build4
 libenchant-2-2:amd64	2.3.3-2build2
 libencode-locale-perl	1.05-3
-libeot0:amd64	0.01-5build3
+libeot0:amd64	0.01-5+deb13u1build0.24.04.1
 libepoxy0:amd64	1.5.10-1build1
 libept1.6.0t64:amd64	1.2.1+nmu1build1
 libepubgen-0.1-1:amd64	0.1.1-1ubuntu6
@@ -638,7 +638,7 @@ libfastjson4:amd64	1.2304.0-1build1
 libfcgi-bin	2.4.2-2.1ubuntu0.24.04.1
 libfcgi-perl	0.82+ds-3build2
 libfcgi0t64:amd64	2.4.2-2.1ubuntu0.24.04.1
-libfdisk1:amd64	2.39.3-9ubuntu6.6
+libfdisk1:amd64	2.39.3-9ubuntu6.7
 libffi8:amd64	3.4.6-1build1
 libfftw3-double3:amd64	3.3.10-1ubuntu3
 libfftw3-single3:amd64	3.3.10-1ubuntu3
@@ -719,8 +719,8 @@ libgoa-1.0-common	3.50.4-0ubuntu2
 libgomp1:amd64	14.2.0-4ubuntu2~24.04.1
 libgpg-error-l10n	1.47-3build2.1
 libgpg-error0:amd64	1.47-3build2.1
-libgpgme11t64:amd64	1.18.0-4.1ubuntu4
-libgpgmepp6t64:amd64	1.18.0-4.1ubuntu4
+libgpgme11t64:amd64	1.18.0-4.1ubuntu4.1
+libgpgmepp6t64:amd64	1.18.0-4.1ubuntu4.1
 libgphoto2-6t64:amd64	2.5.31-2.1ubuntu1.2
 libgphoto2-l10n	2.5.31-2.1ubuntu1.2
 libgphoto2-port12t64:amd64	2.5.31-2.1ubuntu1.2
@@ -912,7 +912,7 @@ libmodule-implementation-perl	0.09-2
 libmodule-runtime-perl	0.016-2
 libmoo-perl	2.005005-1
 libmoox-aliases-perl	0.001006-2
-libmount1:amd64	2.39.3-9ubuntu6.6
+libmount1:amd64	2.39.3-9ubuntu6.7
 libmouse-perl	2.5.10-1build8
 libmousepad0:amd64	0.6.1-1build2
 libmp3lame0:amd64	3.100-6build1
@@ -951,7 +951,7 @@ libnfnetlink0:amd64	1.0.2-2build1
 libnfs14:amd64	5.0.2-1ubuntu0.24.04.2
 libnftables1:amd64	1.0.9-1ubuntu0.1
 libnftnl11:amd64	1.2.6-2build1
-libnghttp2-14:amd64	1.59.0-1ubuntu0.4
+libnghttp2-14:amd64	1.59.0-1ubuntu0.5
 libnl-3-200:amd64	3.7.0-0.3build1.1
 libnl-genl-3-200:amd64	3.7.0-0.3build1.1
 libnl-route-3-200:amd64	3.7.0-0.3build1.1
@@ -1132,7 +1132,7 @@ libsigc++-2.0-0v5:amd64	2.12.1-2
 libsigc++-3.0-0:amd64	3.6.0-2
 libslang2:amd64	2.3.3-3ubuntu0.1
 libsm6:amd64	2:1.2.3-1build3
-libsmartcols1:amd64	2.39.3-9ubuntu6.6
+libsmartcols1:amd64	2.39.3-9ubuntu6.7
 libsmbclient0:amd64	2:4.19.5+dfsg-4ubuntu9.8
 libsnapd-glib-2-1:amd64	1.64-0ubuntu5
 libsnappy1v5:amd64	1.1.10-1build1
@@ -1158,13 +1158,13 @@ libspeechd2:amd64	0.12.0~rc2-2build3
 libspeex1:amd64	1.2.1-2ubuntu2.24.04.2
 libspeexdsp1:amd64	1.2.1-1ubuntu3
 libsphinxbase3t64:amd64	0.8+5prealpha+1-17build2
-libsqlite3-0:amd64	3.45.1-1ubuntu2.11
+libsqlite3-0:amd64	3.45.1-1ubuntu2.12
 libsratom-0-0:amd64	0.6.16-1build1
 libsrt1.5-gnutls:amd64	1.5.3-1build2
 libss2:amd64	1.47.0-2.4~exp1ubuntu4.1
 libssh-4:amd64	0.10.6-2ubuntu0.6
 libssh-gcrypt-4:amd64	0.10.6-2ubuntu0.6
-libssl3t64:amd64	3.0.13-0ubuntu3.17
+libssl3t64:amd64	3.0.13-0ubuntu3.18
 libstartup-notification0:amd64	0.12-6build3
 libstdc++-13-dev:amd64	13.3.0-6ubuntu2~24.04.1
 libstdc++6:amd64	14.2.0-4ubuntu2~24.04.1
@@ -1253,7 +1253,7 @@ libusb-1.0-0:amd64	2:1.0.27-1
 libusbmuxd6:amd64	2.0.2-4build3
 libutempter0:amd64	1.2.1-3build1
 libuuid-perl	0.31-1build3
-libuuid1:amd64	2.39.3-9ubuntu6.6
+libuuid1:amd64	2.39.3-9ubuntu6.7
 libuutil3linux	2.2.2-0ubuntu9.5
 libuv1t64:amd64	1.48.0-1.1build1
 libv4l-0t64:amd64	1.26.1-4build3
@@ -1468,7 +1468,7 @@ mesa-vulkan-drivers:amd64	25.2.8-0ubuntu0.24.04.5
 mobile-broadband-provider-info	20230416-1
 modemmanager	1.23.4-0ubuntu2
 mokutil	0.6.0-2build3
-mount	2.39.3-9ubuntu6.6
+mount	2.39.3-9ubuntu6.7
 mousepad	0.6.1-1build2
 mscompress	0.4-10build1
 mtools	4.0.43-1build1
@@ -1497,7 +1497,7 @@ onboard-common	1.4.1-5ubuntu6
 onboard-data	1.4.1-5ubuntu6
 openprinting-ppds	20230202-1
 openssh-client	1:9.6p1-3ubuntu13.20
-openssl	3.0.13-0ubuntu3.17
+openssl	3.0.13-0ubuntu3.18
 os-prober	1.81ubuntu4
 p11-kit	0.25.3-4ubuntu2.2
 p11-kit-modules:amd64	0.25.3-4ubuntu2.2
@@ -1640,7 +1640,7 @@ python3.12	3.12.3-1ubuntu0.18
 python3.12-minimal	3.12.3-1ubuntu0.18
 readline-common	8.2-4build1
 reiserfsprogs	1:3.6.27-7.1build1
-rfkill	2.39.3-9ubuntu6.6
+rfkill	2.39.3-9ubuntu6.7
 rhythmbox	3.4.7-2ubuntu6
 rhythmbox-data	3.4.7-2ubuntu6
 rhythmbox-plugin-alternative-toolbar	0.20.4-1
@@ -1648,7 +1648,7 @@ rhythmbox-plugins	3.4.7-2ubuntu6
 ristretto	0.13.1-1build2
 rpcsvc-proto	1.4.2-0ubuntu7
 rsync	3.2.8-0ubuntu0.24.04.1
-rsyslog	8.2312.0-3ubuntu9.5
+rsyslog	8.2312.0-3ubuntu9.6
 rtkit	0.13-5build1
 samba-libs:amd64	2:4.19.5+dfsg-4ubuntu9.8
 sane-airscan	0.99.29-0ubuntu4
@@ -1747,8 +1747,8 @@ usb.ids	2024.03.18-1
 usbmuxd	1.1.1-5~exp3ubuntu2.1
 usbutils	1:017-3build1
 user-setup	1.95ubuntu1
-util-linux	2.39.3-9ubuntu6.6
-uuid-runtime	2.39.3-9ubuntu6.6
+util-linux	2.39.3-9ubuntu6.7
+uuid-runtime	2.39.3-9ubuntu6.7
 va-driver-all:amd64	2.20.0-2ubuntu0.2
 vdpau-driver-all:amd64	1.5-2build1
 vim-common	2:9.1.0016-1ubuntu7.20
@@ -1867,13 +1867,13 @@ zstd	1.5.5+dfsg2-2build1.1
 snap:core24	stable	2307
 snap:snapd	stable	28332
 snap:firefox	stable/ubuntu-24.04	9269
-snap:firmware-updater	stable/ubuntu-24.04	289
+snap:firmware-updater	stable/ubuntu-24.04	293
 snap:gnome-46-2404	stable/ubuntu-24.04	184
 snap:bare	stable	5
 snap:gtk-common-themes	stable/ubuntu-24.04	1535
 snap:mesa-2404	stable/ubuntu-24.04	1839
-snap:snap-store	stable/ubuntu-24.04	1509
+snap:snap-store	stable/ubuntu-24.04	1522
 snap:snapd-desktop-integration	stable/ubuntu-24.04	391
 snap:thunderbird	stable/ubuntu-24.04	1346
-snap:core22	stable	3129
+snap:core22	stable	3177
 snap:ubuntu-desktop-bootstrap	24.04/stable/ubuntu-24.04	572
