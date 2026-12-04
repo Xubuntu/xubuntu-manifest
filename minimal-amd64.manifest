@@ -640,7 +640,7 @@ libnetplan1:amd64	1.1.2-8ubuntu1~24.04.3
 libnettle8t64:amd64	3.9.1-2.2build1.1
 libnewt0.52:amd64	0.52.24-2ubuntu2
 libnfnetlink0:amd64	1.0.2-2build1
-libnftables1:amd64	1.0.9-1ubuntu0.1
+libnftables1:amd64	1.0.9-1ubuntu0.2
 libnftnl11:amd64	1.2.6-2build1
 libnghttp2-14:amd64	1.59.0-1ubuntu0.5
 libnl-3-200:amd64	3.7.0-0.3build1.1
@@ -790,7 +790,7 @@ libthai0:amd64	0.1.29-2build1
 libtheora0:amd64	1.1.1+dfsg.1-16.1build3
 libthunarx-3-0:amd64	4.18.8-1build3
 libtie-ixhash-perl	1.23-4
-libtiff6:amd64	4.5.1+git230720-4ubuntu2.6
+libtiff6:amd64	4.5.1+git230720-4ubuntu2.7
 libtimedate-perl	2.3300-2
 libtinfo6:amd64	6.4+20240113-1ubuntu2.2
 libtirpc-common	1.3.4+ds-1.1build1
@@ -847,7 +847,7 @@ libwayland-client0:amd64	1.22.0-2.1build1
 libwayland-cursor0:amd64	1.22.0-2.1build1
 libwayland-egl1:amd64	1.22.0-2.1build1
 libwayland-server0:amd64	1.22.0-2.1build1
-libwbclient0:amd64	2:4.19.5+dfsg-4ubuntu9.8
+libwbclient0:amd64	2:4.19.5+dfsg-4ubuntu9.9
 libwebkit2gtk-4.1-0:amd64	2.52.6-0ubuntu0.24.04.2
 libwebp7:amd64	1.3.2-0.4build3
 libwebpdemux2:amd64	1.3.2-0.4build3
@@ -1011,7 +1011,7 @@ network-manager	1.46.0-1ubuntu2.9
 network-manager-gnome	1.34.0-1ubuntu3
 network-manager-pptp	1.2.12-3build2
 networkd-dispatcher	2.2.4-1
-nftables	1.0.9-1ubuntu0.1
+nftables	1.0.9-1ubuntu0.2
 ntfs-3g	1:2022.10.3-1.2ubuntu3.2
 numactl	2.0.18-1ubuntu0.24.04.1
 numix-gtk-theme	2.6.7-7
