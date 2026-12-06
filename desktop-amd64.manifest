@@ -1905,7 +1905,7 @@ zlib1g:amd64	1:1.3.dfsg+really1.3.1-1ubuntu3.2
 zstd	1.5.7+dfsg-3
 snap:core24	stable	2307
 snap:snapd	stable	28332
-snap:firefox	stable/ubuntu-26.04	9269
+snap:firefox	stable/ubuntu-26.04	9322
 snap:firmware-updater	1/stable/ubuntu-26.04	293
 snap:gnome-46-2404	stable/ubuntu-26.04	184
 snap:bare	stable	5
