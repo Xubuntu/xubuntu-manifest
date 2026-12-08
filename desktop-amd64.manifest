@@ -221,7 +221,7 @@ gir1.2-gstreamer-1.0:amd64	1.24.2-1ubuntu0.2
 gir1.2-gtk-3.0:amd64	3.24.41-4ubuntu1.3
 gir1.2-gtkclutter-1.0:amd64	1.8.4-4build5
 gir1.2-handy-1:amd64	1.8.3-1build2
-gir1.2-harfbuzz-0.0:amd64	8.3.0-2build2
+gir1.2-harfbuzz-0.0:amd64	8.3.0-2ubuntu0.1
 gir1.2-javascriptcoregtk-4.1:amd64	2.52.6-0ubuntu0.24.04.2
 gir1.2-json-1.0:amd64	1.8.0-2build2
 gir1.2-libxfce4ui-2.0:amd64	4.18.4-1build4
@@ -628,7 +628,7 @@ libexif12:amd64	0.6.24-1ubuntu0.24.04.1
 libexiv2-27:amd64	0.27.6-1ubuntu0.3
 libexo-2-0:amd64	4.18.0-1build4
 libexo-common	4.18.0-1build4
-libexpat1:amd64	2.6.1-2ubuntu0.8
+libexpat1:amd64	2.6.1-2ubuntu0.9
 libext2fs2t64:amd64	1.47.0-2.4~exp1ubuntu4.1
 libexttextcat-2.0-0:amd64	3.4.7-1build1
 libexttextcat-data	3.4.7-1build1
@@ -769,9 +769,9 @@ libgvc6	2.42.2-9ubuntu0.1
 libgvpr2:amd64	2.42.2-9ubuntu0.1
 libgxps2t64:amd64	0.3.2-4build3
 libhandy-1-0:amd64	1.8.3-1build2
-libharfbuzz-gobject0:amd64	8.3.0-2build2
-libharfbuzz-icu0:amd64	8.3.0-2build2
-libharfbuzz0b:amd64	8.3.0-2build2
+libharfbuzz-gobject0:amd64	8.3.0-2ubuntu0.1
+libharfbuzz-icu0:amd64	8.3.0-2ubuntu0.1
+libharfbuzz0b:amd64	8.3.0-2ubuntu0.1
 libheif-plugin-aomdec:amd64	1.17.6-1ubuntu4.10
 libheif-plugin-aomenc:amd64	1.17.6-1ubuntu4.10
 libheif1:amd64	1.17.6-1ubuntu4.10
@@ -796,7 +796,7 @@ libhyphen0:amd64	2.8.8-7build3
 libibverbs1:amd64	50.0-2ubuntu0.2
 libical3t64:amd64	3.0.17-1.1build3
 libice6:amd64	2:1.0.10-1build3
-libicu74:amd64	74.2-1ubuntu3.2
+libicu74:amd64	74.2-1ubuntu3.3
 libidn12:amd64	1.42-1ubuntu0.1
 libidn2-0:amd64	2.3.7-2build1.1
 libiec61883-0:amd64	1.2.0-6build1
@@ -978,7 +978,7 @@ libonig5:amd64	6.9.9-1build1
 liboobs-1-5:amd64	3.0.0-4build2
 libopenexr-3-1-30:amd64	3.1.5-5.1build3
 libopengl0:amd64	1.7.0-1build1
-libopenjp2-7:amd64	2.5.0-2ubuntu0.5
+libopenjp2-7:amd64	2.5.0-2ubuntu0.6
 libopenmpt0t64:amd64	0.7.3-1.1build3
 libopus0:amd64	1.4-1build1
 liborc-0.4-0t64:amd64	1:0.4.38-1ubuntu0.1
@@ -1006,8 +1006,8 @@ libpaper-utils	1.1.29build1
 libpaper1:amd64	1.1.29build1
 libparams-classify-perl:amd64	0.015-2build5
 libparams-util-perl	1.102-2build3
-libparted-fs-resize0t64:amd64	3.6-4build1
-libparted2t64:amd64	3.6-4build1
+libparted-fs-resize0t64:amd64	3.6-4ubuntu0.1
+libparted2t64:amd64	3.6-4ubuntu0.1
 libpath-tiny-perl	0.144-1
 libpathplan4:amd64	2.42.2-9ubuntu0.1
 libpcap0.8t64:amd64	1.10.4-4.1ubuntu3.2
@@ -1184,9 +1184,9 @@ libsynctex2:amd64	2023.20230311.66589-9build3
 libsyntax-keyword-try-perl	0.29-1build3
 libsystemd-shared:amd64	255.4-1ubuntu8.19
 libsystemd0:amd64	255.4-1ubuntu8.19
-libtag1v5:amd64	1.13.1-1build1
-libtag1v5-vanilla:amd64	1.13.1-1build1
-libtagc0:amd64	1.13.1-1build1
+libtag1v5:amd64	1.13.1-1ubuntu0.1
+libtag1v5-vanilla:amd64	1.13.1-1ubuntu0.1
+libtagc0:amd64	1.13.1-1ubuntu0.1
 libtalloc2:amd64	2.4.2-1build2
 libtasn1-6:amd64	4.19.0-3ubuntu0.24.04.2
 libtcl8.6:amd64	8.6.14+dfsg-1build1
@@ -1264,7 +1264,7 @@ libva2:amd64	2.20.0-2ubuntu0.2
 libvariable-magic-perl	0.63-1build3
 libvdpau1:amd64	1.5-2build1
 libvidstab1.1:amd64	1.1.0-2build1
-libvisio-0.1-1:amd64	0.1.7-1build9
+libvisio-0.1-1:amd64	0.1.7-1+deb13u1build0.24.04.1
 libvisual-0.4-0:amd64	0.4.2-2build1
 libvolume-key1:amd64	0.3.12-7build2
 libvorbis0a:amd64	1.3.7-1build3
@@ -1391,7 +1391,7 @@ libzimg2:amd64	3.0.5+ds1-1build1
 libzix-0-0:amd64	0.4.2-2build1
 libzmq5:amd64	4.3.5-1build2
 libzpool5linux	2.2.2-0ubuntu9.5
-libzstd1:amd64	1.5.5+dfsg2-2build1.1
+libzstd1:amd64	1.5.5+dfsg2-2ubuntu0.1
 libzvbi-common	0.2.42-2
 libzvbi0t64:amd64	0.2.42-2
 lightdm	1.30.0-0ubuntu14
@@ -1504,7 +1504,7 @@ p11-kit-modules:amd64	0.25.3-4ubuntu2.2
 packagekit	1.2.8-2ubuntu1.5
 packagekit-tools	1.2.8-2ubuntu1.5
 parole	4.18.1-1build2
-parted	3.6-4build1
+parted	3.6-4ubuntu0.1
 passwd	1:4.13+dfsg1-4ubuntu3.2
 pastebinit	1.6.2-1
 patch	2.7.6-7build3
@@ -1863,7 +1863,7 @@ zfs-zed	2.2.2-0ubuntu9.5
 zfsutils-linux	2.2.2-0ubuntu9.5
 zip	3.0-13ubuntu0.3
 zlib1g:amd64	1:1.3.dfsg-3.1ubuntu2.3
-zstd	1.5.5+dfsg2-2build1.1
+zstd	1.5.5+dfsg2-2ubuntu0.1
 snap:core24	stable	2307
 snap:snapd	stable	28332
 snap:firefox	stable/ubuntu-24.04	9322
