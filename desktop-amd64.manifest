@@ -225,7 +225,7 @@ gir1.2-girepository-3.0:amd64	2.88.0-1ubuntu0.1
 gir1.2-glib-2.0:amd64	2.88.0-1ubuntu0.1
 gir1.2-gmenu-3.0:amd64	3.38.1-1ubuntu1
 gir1.2-graphene-1.0:amd64	1.10.8-5build1
-gir1.2-gst-plugins-base-1.0:amd64	1.28.2-1ubuntu0.3
+gir1.2-gst-plugins-base-1.0:amd64	1.28.2-1ubuntu0.4
 gir1.2-gstreamer-1.0:amd64	1.28.2-1ubuntu0.1
 gir1.2-gtk-3.0:amd64	3.24.52-0ubuntu1
 gir1.2-gtk-4.0:amd64	4.22.4+ds-0ubuntu0.2
@@ -292,13 +292,13 @@ grub-pc	2.14-2ubuntu2.1
 grub-pc-bin	2.14-2ubuntu2.1
 grub2-common	2.14-2ubuntu2.1
 gsettings-desktop-schemas	50.0-1ubuntu2
-gstreamer1.0-gl:amd64	1.28.2-1ubuntu0.3
+gstreamer1.0-gl:amd64	1.28.2-1ubuntu0.4
 gstreamer1.0-gtk3:amd64	1.28.2-2ubuntu0.6
 gstreamer1.0-libav:amd64	1.28.2-1
-gstreamer1.0-plugins-base:amd64	1.28.2-1ubuntu0.3
+gstreamer1.0-plugins-base:amd64	1.28.2-1ubuntu0.4
 gstreamer1.0-plugins-good:amd64	1.28.2-2ubuntu0.6
 gstreamer1.0-tools	1.28.2-1ubuntu0.1
-gstreamer1.0-x:amd64	1.28.2-1ubuntu0.3
+gstreamer1.0-x:amd64	1.28.2-1ubuntu0.4
 gtk-update-icon-cache	4.22.4+ds-0ubuntu0.2
 gtk2-engines-murrine:amd64	0.98.2-4ubuntu1
 gtk2-engines-pixbuf:amd64	2.24.33-10
@@ -652,7 +652,7 @@ libexiv2-28:amd64	0.28.8+dfsg-1
 libexiv2-data	0.28.8+dfsg-1
 libexo-2-0:amd64	4.20.0-1build1
 libexo-common	4.20.0-1build1
-libexpat1:amd64	2.7.4-1ubuntu0.4
+libexpat1:amd64	2.7.4-1ubuntu0.5
 libext2fs2t64:amd64	1.47.2-3ubuntu4
 libexttextcat-2.0-0:amd64	3.4.7-2
 libexttextcat-data	3.4.7-2
@@ -760,8 +760,8 @@ libgsm1:amd64	1.0.23-2
 libgspell-1-3:amd64	1.14.2-2
 libgspell-1-common	1.14.2-2
 libgssapi-krb5-2:amd64	1.22.1-2ubuntu4.3
-libgstreamer-gl1.0-0:amd64	1.28.2-1ubuntu0.3
-libgstreamer-plugins-base1.0-0:amd64	1.28.2-1ubuntu0.3
+libgstreamer-gl1.0-0:amd64	1.28.2-1ubuntu0.4
+libgstreamer-plugins-base1.0-0:amd64	1.28.2-1ubuntu0.4
 libgstreamer-plugins-extra1.0-0:amd64	1.28.2-1ubuntu1.2
 libgstreamer1.0-0:amd64	1.28.2-1ubuntu0.1
 libgtk-3-0t64:amd64	3.24.52-0ubuntu1
@@ -818,7 +818,7 @@ libhyphen0:amd64	2.8.8-7build4
 libibus-1.0-5:amd64	1.5.34~rc2-1ubuntu0.1
 libibverbs1:amd64	61.0-2ubuntu3
 libice6:amd64	2:1.1.1-1build1
-libicu78:amd64	78.2-2ubuntu1
+libicu78:amd64	78.2-2ubuntu1.1
 libidn12:amd64	1.43-2ubuntu0.26.04.1
 libidn2-0:amd64	2.3.8-4build1
 libiec61883-0:amd64	1.2.0-8
@@ -1002,7 +1002,7 @@ libonig5:amd64	6.9.10-1build1
 liboobs-1-5:amd64	3.0.0-4.4
 libopenexr-3-1-30:amd64	3.1.13-2build1
 libopengl0:amd64	1.7.0-3
-libopenjp2-7:amd64	2.5.4-1ubuntu0.1
+libopenjp2-7:amd64	2.5.4-1ubuntu0.2
 libopenmpt0t64:amd64	0.8.4-1
 libopus0:amd64	1.6.1-1
 liborc-0.4-0t64:amd64	1:0.4.42-2
@@ -1030,8 +1030,8 @@ libpaper-utils	2.2.5-0.3maysync1
 libpaper2:amd64	2.2.5-0.3maysync1
 libparams-classify-perl:amd64	0.015-2build6
 libparams-util-perl	1.102-3build1
-libparted-fs-resize0t64:amd64	3.6-6
-libparted2t64:amd64	3.6-6
+libparted-fs-resize0t64:amd64	3.6-6ubuntu0.1
+libparted2t64:amd64	3.6-6ubuntu0.1
 libpath-tiny-perl	0.148-1
 libpathplan4:amd64	14.1.2-1ubuntu1
 libpcap0.8t64:amd64	1.10.6-1ubuntu1.2
@@ -1288,7 +1288,7 @@ libva2:amd64	2.23.0-1ubuntu1
 libvariable-magic-perl	0.64-1build1
 libvdpau1:amd64	1.5-4
 libvidstab1.1:amd64	1.1.0-2.1
-libvisio-0.1-1:amd64	0.1.10-1build1
+libvisio-0.1-1:amd64	0.1.10-1ubuntu0.1
 libvisual-0.4-0:amd64	0.4.2-4
 libvolume-key1:amd64	0.3.12-10build2
 libvorbis0a:amd64	1.3.7-3build2
@@ -1418,7 +1418,7 @@ libzimg2:amd64	3.0.6+ds1-1
 libzix-0-0:amd64	0.8.0-1
 libzmq5:amd64	4.3.5-1build3
 libzpool7linux:amd64	2.4.1-1ubuntu5.1
-libzstd1:amd64	1.5.7+dfsg-3
+libzstd1:amd64	1.5.7+dfsg-3ubuntu0.1
 libzvbi-common	0.2.44-1ubuntu2
 libzvbi0t64:amd64	0.2.44-1ubuntu2
 lightdm	1.32.0-6ubuntu4
@@ -1465,7 +1465,7 @@ lm-sensors	1:3.6.2-2build1
 localechooser-data	2.89ubuntu7
 locales	2.43-2ubuntu2.7
 login	1:4.16.0-2+really2.41.3-3ubuntu2.4
-login.defs	1:4.17.4-2ubuntu3
+login.defs	1:4.17.4-2ubuntu3.1
 logrotate	3.22.0-1build1
 logsave	1.47.2-3ubuntu4
 lsb-release	12.1-2build1
@@ -1538,8 +1538,8 @@ p11-kit	0.26.2-2
 p11-kit-modules:amd64	0.26.2-2
 packagekit	1.3.4-3ubuntu1.2
 parole	4.20.0-1
-parted	3.6-6
-passwd	1:4.17.4-2ubuntu3
+parted	3.6-6ubuntu0.1
+passwd	1:4.17.4-2ubuntu3.1
 pastebinit	1.8.0-1
 patch	2.8-2build1
 patchutils	0.4.3-1ubuntu1
@@ -1902,7 +1902,7 @@ zfs-zed	2.4.1-1ubuntu5.1
 zfsutils-linux	2.4.1-1ubuntu5.1
 zip	3.0-15ubuntu3.1
 zlib1g:amd64	1:1.3.dfsg+really1.3.1-1ubuntu3.2
-zstd	1.5.7+dfsg-3
+zstd	1.5.7+dfsg-3ubuntu0.1
 snap:core24	stable	2307
 snap:snapd	stable	28332
 snap:firefox	stable/ubuntu-26.04	9322
