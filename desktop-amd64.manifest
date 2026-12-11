@@ -16,7 +16,7 @@ apport-core-dump-handler	2.34.1-0ubuntu0.1
 apport-gtk	2.34.1-0ubuntu0.1
 apport-symptoms	0.25build1
 appstream	1.1.2-1
-apt	3.2.1ubuntu0.1
+apt	3.2.2ubuntu0.1
 apt-config-icons	1.1.2-1
 apt-config-icons-hidpi	1.1.2-1
 aptdaemon	2.0.2build1
@@ -69,8 +69,8 @@ catfish	4.20.0-2
 chrony	4.8-2ubuntu1
 cifs-utils	2:7.4-1ubuntu0.26.04.4
 cloud-guest-utils	0.33-1build1
-cloud-init	26.2-0ubuntu1~26.04.2
-cloud-init-base	26.2-0ubuntu1~26.04.2
+cloud-init	26.2-0ubuntu1~26.04.3
+cloud-init-base	26.2-0ubuntu1~26.04.3
 colord	1.4.8-3
 colord-data	1.4.8-3
 command-not-found	23.04.0build1
@@ -89,27 +89,27 @@ cron-daemon-common	3.0pl1-200ubuntu1
 cryptsetup	2:2.8.4-1ubuntu4
 cryptsetup-bin	2:2.8.4-1ubuntu4
 cryptsetup-initramfs	2:2.8.4-1ubuntu4
-cups	2.4.16-1ubuntu1.3
+cups	2.4.16-1ubuntu1.6
 cups-browsed	2.1.1-0ubuntu3
-cups-bsd	2.4.16-1ubuntu1.3
-cups-client	2.4.16-1ubuntu1.3
-cups-common	2.4.16-1ubuntu1.3
-cups-core-drivers	2.4.16-1ubuntu1.3
-cups-daemon	2.4.16-1ubuntu1.3
+cups-bsd	2.4.16-1ubuntu1.6
+cups-client	2.4.16-1ubuntu1.6
+cups-common	2.4.16-1ubuntu1.6
+cups-core-drivers	2.4.16-1ubuntu1.6
+cups-daemon	2.4.16-1ubuntu1.6
 cups-filters	2.0.1-0ubuntu4.1
 cups-filters-core-drivers	2.0.1-0ubuntu4.1
-cups-ipp-utils	2.4.16-1ubuntu1.3
+cups-ipp-utils	2.4.16-1ubuntu1.6
 cups-pk-helper	0.2.6-2.1build1
-cups-ppdc	2.4.16-1ubuntu1.3
-cups-server-common	2.4.16-1ubuntu1.3
+cups-ppdc	2.4.16-1ubuntu1.6
+cups-server-common	2.4.16-1ubuntu1.6
 dash	0.5.12-12ubuntu3
-dbus	1.16.2-2ubuntu4
-dbus-bin	1.16.2-2ubuntu4
-dbus-daemon	1.16.2-2ubuntu4
-dbus-session-bus-common	1.16.2-2ubuntu4
-dbus-system-bus-common	1.16.2-2ubuntu4
-dbus-user-session	1.16.2-2ubuntu4
-dbus-x11	1.16.2-2ubuntu4
+dbus	1.16.2-2ubuntu4.1
+dbus-bin	1.16.2-2ubuntu4.1
+dbus-daemon	1.16.2-2ubuntu4.1
+dbus-session-bus-common	1.16.2-2ubuntu4.1
+dbus-system-bus-common	1.16.2-2ubuntu4.1
+dbus-user-session	1.16.2-2ubuntu4.1
+dbus-x11	1.16.2-2ubuntu4.1
 dc	1.07.1-4build1
 dconf-gsettings-backend:amd64	0.49.0-4
 dconf-service	0.49.0-4
@@ -121,7 +121,7 @@ dhcpcd-base	1:10.3.0-7
 dictionaries-common	1.31.4
 diffstat	1.68-1
 diffutils	1:3.12-1ubuntu0.1
-dirmngr	2.4.8-4ubuntu3.1
+dirmngr	2.4.8-4ubuntu3.2
 distro-info	1.15ubuntu0.1
 distro-info-data	2026.10.12-0ubuntu0.26.04.1
 dmeventd	2:1.02.205-2ubuntu3
@@ -225,7 +225,7 @@ gir1.2-girepository-3.0:amd64	2.88.0-1ubuntu0.1
 gir1.2-glib-2.0:amd64	2.88.0-1ubuntu0.1
 gir1.2-gmenu-3.0:amd64	3.38.1-1ubuntu1
 gir1.2-graphene-1.0:amd64	1.10.8-5build1
-gir1.2-gst-plugins-base-1.0:amd64	1.28.2-1ubuntu0.4
+gir1.2-gst-plugins-base-1.0:amd64	1.28.2-1ubuntu0.5
 gir1.2-gstreamer-1.0:amd64	1.28.2-1ubuntu0.1
 gir1.2-gtk-3.0:amd64	3.24.52-0ubuntu1
 gir1.2-gtk-4.0:amd64	4.22.4+ds-0ubuntu0.2
@@ -268,17 +268,17 @@ gnome-system-tools	3.0.0-11ubuntu1
 gnome-themes-extra:amd64	3.28-5
 gnome-themes-extra-data	3.28-5
 gnu-coreutils	9.7-3ubuntu2.1
-gnupg	2.4.8-4ubuntu3.1
-gnupg-l10n	2.4.8-4ubuntu3.1
-gnupg-utils	2.4.8-4ubuntu3.1
+gnupg	2.4.8-4ubuntu3.2
+gnupg-l10n	2.4.8-4ubuntu3.2
+gnupg-utils	2.4.8-4ubuntu3.2
 gparted	1.8.0-1
 gparted-common	1.8.0-1
-gpg	2.4.8-4ubuntu3.1
-gpg-agent	2.4.8-4ubuntu3.1
-gpg-wks-client	2.4.8-4ubuntu3.1
-gpgconf	2.4.8-4ubuntu3.1
-gpgsm	2.4.8-4ubuntu3.1
-gpgv	2.4.8-4ubuntu3.1
+gpg	2.4.8-4ubuntu3.2
+gpg-agent	2.4.8-4ubuntu3.2
+gpg-wks-client	2.4.8-4ubuntu3.2
+gpgconf	2.4.8-4ubuntu3.2
+gpgsm	2.4.8-4ubuntu3.2
+gpgv	2.4.8-4ubuntu3.2
 graphviz	14.1.2-1ubuntu1
 grep	3.12-1
 greybird-gtk-theme	3.23.4-1ubuntu1
@@ -292,13 +292,13 @@ grub-pc	2.14-2ubuntu2.1
 grub-pc-bin	2.14-2ubuntu2.1
 grub2-common	2.14-2ubuntu2.1
 gsettings-desktop-schemas	50.0-1ubuntu2
-gstreamer1.0-gl:amd64	1.28.2-1ubuntu0.4
-gstreamer1.0-gtk3:amd64	1.28.2-2ubuntu0.6
+gstreamer1.0-gl:amd64	1.28.2-1ubuntu0.5
+gstreamer1.0-gtk3:amd64	1.28.2-2ubuntu0.7
 gstreamer1.0-libav:amd64	1.28.2-1
-gstreamer1.0-plugins-base:amd64	1.28.2-1ubuntu0.4
-gstreamer1.0-plugins-good:amd64	1.28.2-2ubuntu0.6
+gstreamer1.0-plugins-base:amd64	1.28.2-1ubuntu0.5
+gstreamer1.0-plugins-good:amd64	1.28.2-2ubuntu0.7
 gstreamer1.0-tools	1.28.2-1ubuntu0.1
-gstreamer1.0-x:amd64	1.28.2-1ubuntu0.4
+gstreamer1.0-x:amd64	1.28.2-1ubuntu0.5
 gtk-update-icon-cache	4.22.4+ds-0ubuntu0.2
 gtk2-engines-murrine:amd64	0.98.2-4ubuntu1
 gtk2-engines-pixbuf:amd64	2.24.33-10
@@ -311,7 +311,7 @@ gvfs-fuse	1.60.0-1ubuntu0.2
 gvfs-libs:amd64	1.60.0-1ubuntu0.2
 gzip	1.14-1~exp2ubuntu1.1
 hdparm	9.65+ds-1.1build1
-heif-gdk-pixbuf:amd64	1.21.2-3ubuntu0.7
+heif-gdk-pixbuf:amd64	1.21.2-3ubuntu0.8
 hexchat	2.16.2-1build6
 hexchat-common	2.16.2-1build6
 hexchat-lua:amd64	2.16.2-1build6
@@ -355,7 +355,7 @@ iso-codes	4.20.1-1
 iucode-tool	2.3.1-3build2
 iw	6.17-1
 jfsutils	1.1.15-7
-jq	1.8.1-4ubuntu2.1
+jq	1.8.1-4ubuntu2.2
 kbd	2.7.1-2ubuntu2
 keyboard-configuration	1.237ubuntu3.1
 keyutils	1.6.3-6ubuntu3
@@ -425,7 +425,7 @@ libaom3:amd64	3.13.1-2ubuntu0.1
 libapparmor1:amd64	5.0.2-0ubuntu1~26.04.1
 libappstream5:amd64	1.1.2-1
 libapt-pkg-perl	0.1.43
-libapt-pkg7.0:amd64	3.2.1ubuntu0.1
+libapt-pkg7.0:amd64	3.2.2ubuntu0.1
 libarchive-zip-perl	1.68-1
 libarchive13t64:amd64	3.8.5-1ubuntu2.3
 libargon2-1:amd64	0~20190702+dfsg-5
@@ -497,12 +497,12 @@ libburn4t64:amd64	1.5.6-1.2build1
 libbytesize-common	2.12-1
 libbytesize1:amd64	2.12-1
 libbz2-1.0:amd64	1.0.8-6ubuntu0.1
-libc-bin	2.43-2ubuntu2.7
-libc-dev-bin	2.43-2ubuntu2.7
-libc-gconv-modules-extra:amd64	2.43-2ubuntu2.7
-libc6:amd64	2.43-2ubuntu2.7
-libc6-dbg:amd64	2.43-2ubuntu2.7
-libc6-dev:amd64	2.43-2ubuntu2.7
+libc-bin	2.43-2ubuntu2.8
+libc-dev-bin	2.43-2ubuntu2.8
+libc-gconv-modules-extra:amd64	2.43-2ubuntu2.8
+libc6:amd64	2.43-2ubuntu2.8
+libc6-dbg:amd64	2.43-2ubuntu2.8
+libc6-dev:amd64	2.43-2ubuntu2.8
 libcaca0:amd64	0.99.beta20-6ubuntu2.1
 libcairo-gobject-perl	1.005-4build4
 libcairo-gobject2:amd64	1.18.4-3
@@ -568,10 +568,10 @@ libcrypt1:amd64	1:4.5.1-1
 libcryptsetup12:amd64	2:2.8.4-1ubuntu4
 libctf-nobfd0:amd64	2.46-3ubuntu2.1
 libctf0:amd64	2.46-3ubuntu2.1
-libcups2t64:amd64	2.4.16-1ubuntu1.3
+libcups2t64:amd64	2.4.16-1ubuntu1.6
 libcupsfilters2-common	2.1.1-0ubuntu5
 libcupsfilters2t64:amd64	2.1.1-0ubuntu5
-libcupsimage2t64:amd64	2.4.16-1ubuntu1.3
+libcupsimage2t64:amd64	2.4.16-1ubuntu1.6
 libcurl3t64-gnutls:amd64	8.18.0-1ubuntu2.8
 libcurl4t64:amd64	8.18.0-1ubuntu2.8
 libdaemon0:amd64	0.14-7.1ubuntu5
@@ -585,7 +585,7 @@ libdata-validate-uri-perl	0.07-3
 libdatrie1:amd64	0.2.14-1
 libdav1d7:amd64	1.5.3-1
 libdb5.3t64:amd64	5.3.28+dfsg2-10ubuntu1
-libdbus-1-3:amd64	1.16.2-2ubuntu4
+libdbus-1-3:amd64	1.16.2-2ubuntu4.1
 libdbus-glib-1-2:amd64	0.114-2
 libdbusmenu-glib4:amd64	18.10.20180917~bzr492+repack1-4build1
 libdbusmenu-gtk3-4:amd64	18.10.20180917~bzr492+repack1-4build1
@@ -603,8 +603,8 @@ libdevmapper-event1.02.1:amd64	2:1.02.205-2ubuntu3
 libdevmapper1.02.1:amd64	2:1.02.205-2ubuntu3
 libdisplay-info3:amd64	0.3.0-1
 libdistro-info-perl	1.15ubuntu0.1
-libdjvulibre-text	3.5.29-1
-libdjvulibre21:amd64	3.5.29-1
+libdjvulibre-text	3.5.29-1ubuntu0.1
+libdjvulibre21:amd64	3.5.29-1ubuntu0.1
 libdmapsharing-4.0-3t64:amd64	3.9.13-5
 libdotconf0:amd64	1.4.1-1build1
 libdpkg-perl	1.23.7ubuntu1
@@ -760,9 +760,9 @@ libgsm1:amd64	1.0.23-2
 libgspell-1-3:amd64	1.14.2-2
 libgspell-1-common	1.14.2-2
 libgssapi-krb5-2:amd64	1.22.1-2ubuntu4.3
-libgstreamer-gl1.0-0:amd64	1.28.2-1ubuntu0.4
-libgstreamer-plugins-base1.0-0:amd64	1.28.2-1ubuntu0.4
-libgstreamer-plugins-extra1.0-0:amd64	1.28.2-1ubuntu1.2
+libgstreamer-gl1.0-0:amd64	1.28.2-1ubuntu0.5
+libgstreamer-plugins-base1.0-0:amd64	1.28.2-1ubuntu0.5
+libgstreamer-plugins-extra1.0-0:amd64	1.28.2-1ubuntu1.3
 libgstreamer1.0-0:amd64	1.28.2-1ubuntu0.1
 libgtk-3-0t64:amd64	3.24.52-0ubuntu1
 libgtk-3-bin	3.24.52-0ubuntu1
@@ -794,9 +794,9 @@ libharfbuzz-gobject0:amd64	12.3.2-2
 libharfbuzz-icu0:amd64	12.3.2-2
 libharfbuzz-subset0:amd64	12.3.2-2
 libharfbuzz0b:amd64	12.3.2-2
-libheif-plugin-aomdec:amd64	1.21.2-3ubuntu0.7
-libheif-plugin-aomenc:amd64	1.21.2-3ubuntu0.7
-libheif1:amd64	1.21.2-3ubuntu0.7
+libheif-plugin-aomdec:amd64	1.21.2-3ubuntu0.8
+libheif-plugin-aomenc:amd64	1.21.2-3ubuntu0.8
+libheif1:amd64	1.21.2-3ubuntu0.8
 libhogweed6t64:amd64	3.10.2-1
 libhpmud0:amd64	3.24.4+dfsg0-0ubuntu8.4
 libhtml-form-perl	6.13-1build1
@@ -858,7 +858,7 @@ libjbig2dec0:amd64	0.20-1ubuntu0.26.04.1
 libjemalloc2:amd64	5.3.0-4
 libjpeg-turbo8:amd64	2.1.5-4ubuntu4
 libjpeg8:amd64	8c-2ubuntu12
-libjq1:amd64	1.8.1-4ubuntu2.1
+libjq1:amd64	1.8.1-4ubuntu2.2
 libjs-mathjax	2.7.9+dfsg-1build1
 libjs-sphinxdoc	8.2.3-12
 libjson-c5:amd64	0.18+ds-3
@@ -883,8 +883,8 @@ liblcms2-2:amd64	2.17-1ubuntu0.2
 liblcms2-utils	2.17-1ubuntu0.2
 libldacbt-abr2:amd64	2.0.2.3+git20200429+ed310a0-5build1
 libldacbt-enc2:amd64	2.0.2.3+git20200429+ed310a0-5build1
-libldap-common	2.6.10+dfsg-1ubuntu5
-libldap2:amd64	2.6.10+dfsg-1ubuntu5
+libldap-common	2.6.13+dfsg-0ubuntu0.26.04.1
+libldap2:amd64	2.6.13+dfsg-0ubuntu0.26.04.1
 libldb2:amd64	2:2.11.0+samba4.23.6+dfsg-1ubuntu2.4
 liblerc4:amd64	4.0.0+ds-5ubuntu2
 liblightdm-gobject-1-0:amd64	1.32.0-6ubuntu4
@@ -1063,7 +1063,7 @@ libpolkit-gobject-1-0:amd64	127-2ubuntu1.1
 libpoppler-cpp3:amd64	26.01.0-2ubuntu0.3
 libpoppler-glib8t64:amd64	26.01.0-2ubuntu0.3
 libpoppler156:amd64	26.01.0-2ubuntu0.3
-libpopt0:amd64	1.19+dfsg-2build1
+libpopt0:amd64	1.19+dfsg-2ubuntu0.26.04.1
 libportaudio2:amd64	19.7.0+git20260206.e1b70d33-0ubuntu1
 libppd2:amd64	2:2.1.1-0ubuntu2
 libppd2-common	2:2.1.1-0ubuntu2
@@ -1162,7 +1162,7 @@ libsmartcols1:amd64	2.41.3-3ubuntu2.4
 libsmbclient0:amd64	2:4.23.6+dfsg-1ubuntu2.4
 libsnapd-glib-2-1:amd64	1.72-0ubuntu3
 libsnappy1v5:amd64	1.2.2-2
-libsndfile1:amd64	1.2.2-4ubuntu0.26.04.1
+libsndfile1:amd64	1.2.2-4ubuntu0.26.04.2
 libsnmp-base	5.9.4+dfsg-2ubuntu3.1
 libsnmp40t64:amd64	5.9.4+dfsg-2ubuntu3.1
 libsocket6-perl	0.29-3build4
@@ -1369,7 +1369,7 @@ libxfconf-0-3:amd64	4.20.0-1build1
 libxfixes3:amd64	1:6.0.0-2build2
 libxfont2:amd64	1:2.0.6-2ubuntu0.2
 libxft2:amd64	2.3.6-1build2
-libxi6:amd64	2:1.8.2-2ubuntu0.26.04.1
+libxi6:amd64	2:1.8.2-2ubuntu0.26.04.2
 libxinerama1:amd64	2:1.1.4-3build2
 libxkbcommon-x11-0:amd64	1.13.1-1
 libxkbcommon0:amd64	1.13.1-1
@@ -1463,7 +1463,7 @@ linux-tools-7.0.0-48-generic	7.0.0-48.48
 linux-tools-common	7.0.0-48.48
 lm-sensors	1:3.6.2-2build1
 localechooser-data	2.89ubuntu7
-locales	2.43-2ubuntu2.7
+locales	2.43-2ubuntu2.8
 login	1:4.16.0-2+really2.41.3-3ubuntu2.4
 login.defs	1:4.17.4-2ubuntu3.1
 logrotate	3.22.0-1build1
@@ -1541,7 +1541,7 @@ parole	4.20.0-1
 parted	3.6-6ubuntu0.1
 passwd	1:4.17.4-2ubuntu3.1
 pastebinit	1.8.0-1
-patch	2.8-2build1
+patch	2.8-2ubuntu0.26.04.1
 patchutils	0.4.3-1ubuntu1
 pavucontrol	6.1-1build1
 pci.ids	0.0~2026.02.12-1
@@ -1688,7 +1688,7 @@ rhythmbox-plugins	3.4.9-3ubuntu3
 ristretto	0.13.4-1
 rpcsvc-proto	1.4.3-1build1
 rsync	3.5.2+ds1-2ubuntu0.26.04.1
-rsyslog	8.2512.0-1ubuntu4.4
+rsyslog	8.2512.0-1ubuntu4.5
 rtkit	0.14-1ubuntu0.1
 rust-coreutils	0.10.0-1ubuntu2~26.04.1
 samba-libs:amd64	2:4.23.6+dfsg-1ubuntu2.4
@@ -1721,7 +1721,7 @@ ssl-cert	1.1.3ubuntu2
 strace	6.19+ds-0ubuntu5
 sudo	1.9.17p2-1ubuntu3.2
 sudo-common	1.2ubuntu
-sudo-rs	0.2.13-0ubuntu1.2
+sudo-rs	0.2.13-0ubuntu1.3
 synaptic	0.91.7build1
 sysstat	12.7.7-0ubuntu2
 system-config-printer	1.5.18-4ubuntu2
@@ -1735,7 +1735,7 @@ systemd-resolved	259.9-0ubuntu0.1
 systemd-sysv	259.9-0ubuntu0.1
 sysvinit-utils	3.15-5ubuntu1
 t1utils	1.41-4build4
-tar	1.35+dfsg-4ubuntu0.4
+tar	1.35+dfsg-4ubuntu0.5
 tcl	8.6.16build1
 tcl8.6	8.6.17+dfsg-1build1
 tcpdump	4.99.6-1
@@ -1815,7 +1815,7 @@ xbrlapi	6.7-1ubuntu6
 xcursor-themes	1.0.6-0ubuntu2
 xcvt	0.1.3-1build1
 xdg-dbus-proxy	0.1.7-1
-xdg-desktop-portal	1.21.1+ds-1ubuntu3.1
+xdg-desktop-portal	1.21.1+ds-1ubuntu3.2
 xdg-desktop-portal-gtk	1.15.3-2ubuntu1
 xdg-user-dirs	0.19-1
 xdg-user-dirs-gtk	0.16-1
@@ -1903,7 +1903,7 @@ zfsutils-linux	2.4.1-1ubuntu5.1
 zip	3.0-15ubuntu3.1
 zlib1g:amd64	1:1.3.dfsg+really1.3.1-1ubuntu3.2
 zstd	1.5.7+dfsg-3ubuntu0.1
-snap:core24	stable	2307
+snap:core24	stable	2322
 snap:snapd	stable	28332
 snap:firefox	stable/ubuntu-26.04	9322
 snap:firmware-updater	1/stable/ubuntu-26.04	293
@@ -1913,5 +1913,5 @@ snap:gtk-common-themes	stable/ubuntu-26.04	1535
 snap:mesa-2404	stable/ubuntu-26.04	1839
 snap:snap-store	2/stable/ubuntu-26.04	1522
 snap:snapd-desktop-integration	stable/ubuntu-26.04	391
-snap:thunderbird	stable/ubuntu-26.04	1346
+snap:thunderbird	stable/ubuntu-26.04	1359
 snap:ubuntu-desktop-bootstrap	26.04/stable/ubuntu-26.04	719
