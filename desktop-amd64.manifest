@@ -194,7 +194,7 @@ gcc	4:15.2.0-5ubuntu1
 gcc-15	15.2.0-16ubuntu1
 gcc-15-base:amd64	15.2.0-16ubuntu1
 gcc-15-x86-64-linux-gnu	15.2.0-16ubuntu1
-gcc-16-base:amd64	16-20260322-1ubuntu1
+gcc-16-base:amd64	16-20260322-1ubuntu1.1
 gcc-x86-64-linux-gnu	4:15.2.0-5ubuntu1
 gcr	3.41.2-6
 gcr4	4.4.0.1-8
@@ -429,7 +429,7 @@ libapt-pkg7.0:amd64	3.2.2ubuntu0.1
 libarchive-zip-perl	1.68-1
 libarchive13t64:amd64	3.8.5-1ubuntu2.3
 libargon2-1:amd64	0~20190702+dfsg-5
-libasan8:amd64	16-20260322-1ubuntu1
+libasan8:amd64	16-20260322-1ubuntu1.1
 libasound2-data	1.2.15.3-1ubuntu1.3
 libasound2-plugins:amd64	1.2.12-2build1
 libasound2t64:amd64	1.2.15.3-1ubuntu1.3
@@ -441,7 +441,7 @@ libatasmart4:amd64	0.19-6
 libatk-bridge2.0-0t64:amd64	2.60.4-0ubuntu0.1
 libatk1.0-0t64:amd64	2.60.4-0ubuntu0.1
 libatkmm-1.6-1v5:amd64	2.28.4-2
-libatomic1:amd64	16-20260322-1ubuntu1
+libatomic1:amd64	16-20260322-1ubuntu1.1
 libatopology2t64:amd64	1.2.15.3-1ubuntu1.3
 libatrildocument3t64:amd64	1.28.2-1
 libatrilview3t64:amd64	1.28.2-1
@@ -522,7 +522,7 @@ libcap2:amd64	1:2.75-10ubuntu2
 libcap2-bin	1:2.75-10ubuntu2
 libcapture-tiny-perl	0.50-1
 libcbor0.10:amd64	0.10.2-2ubuntu3
-libcc1-0:amd64	16-20260322-1ubuntu1
+libcc1-0:amd64	16-20260322-1ubuntu1.1
 libccolamd3:amd64	1:7.12.2+dfsg-1ubuntu1
 libcdio-cdda2t64:amd64	10.2+2.0.2-2
 libcdio-paranoia2t64:amd64	10.2+2.0.2-2
@@ -697,7 +697,7 @@ libgarcon-common	4.20.0-1build1
 libgarcon-gtk3-1-0:amd64	4.20.0-1build1
 libgbm1:amd64	26.2.4-1ubuntu1~26.04.1
 libgcc-15-dev:amd64	15.2.0-16ubuntu1
-libgcc-s1:amd64	16-20260322-1ubuntu1
+libgcc-s1:amd64	16-20260322-1ubuntu1.1
 libgck-1-0:amd64	3.41.2-6
 libgck-2-2:amd64	4.4.0.1-8
 libgcr-4-4:amd64	4.4.0.1-8
@@ -713,7 +713,7 @@ libgee-0.8-2:amd64	0.20.8-2
 libgegl-0.4-0t64:amd64	1:0.4.70-1
 libgegl-common	1:0.4.70-1
 libgexiv2-2:amd64	0.14.6-2
-libgfortran5:amd64	16-20260322-1ubuntu1
+libgfortran5:amd64	16-20260322-1ubuntu1.1
 libgimp-3.0-0:amd64	3.2.2-1ubuntu0.26.04.1
 libgirepository-1.0-1:amd64	1.86.0-6build1
 libgirepository-2.0-0:amd64	2.88.0-1ubuntu0.1
@@ -738,7 +738,7 @@ libgnome-menu-3-0:amd64	3.38.1-1ubuntu1
 libgnutls30t64:amd64	3.8.12-2ubuntu1.1
 libgoa-1.0-0b:amd64	3.58.0-1
 libgoa-1.0-common	3.58.0-1
-libgomp1:amd64	16-20260322-1ubuntu1
+libgomp1:amd64	16-20260322-1ubuntu1.1
 libgpg-error-l10n	1.58-2
 libgpg-error0:amd64	1.58-2
 libgpgme45:amd64	2.0.1-2ubuntu0.1
@@ -812,7 +812,7 @@ libhttp-date-perl	6.06-1ubuntu0.26.04.1
 libhttp-message-perl	7.01-1ubuntu1
 libhttp-negotiate-perl	6.01-2
 libhunspell-1.7-0:amd64	1.7.2+really1.7.2-11
-libhwasan0:amd64	16-20260322-1ubuntu1
+libhwasan0:amd64	16-20260322-1ubuntu1.1
 libhwy1t64:amd64	1.3.0-2
 libhyphen0:amd64	2.8.8-7build4
 libibus-1.0-5:amd64	1.5.34~rc2-1ubuntu0.1
@@ -848,7 +848,7 @@ libisl23:amd64	0.27-1build1
 libisofs6t64:amd64	1.5.6.pl01-1.1ubuntu3
 libiterator-perl	0.03+ds1-2
 libiterator-util-perl	0.02+ds1-2
-libitm1:amd64	16-20260322-1ubuntu1
+libitm1:amd64	16-20260322-1ubuntu1.1
 libjack-jackd2-0:amd64	1.9.22~dfsg-5build1
 libjansson4:amd64	2.14-2build4
 libjavascriptcoregtk-4.1-0:amd64	2.52.6-0ubuntu0.26.04.2
@@ -903,7 +903,7 @@ liblouis20:amd64	3.36.0-1
 liblouisutdml-bin	2.12.0-8build1
 liblouisutdml-data	2.12.0-8build1
 liblouisutdml9t64:amd64	2.12.0-8build1
-liblsan0:amd64	16-20260322-1ubuntu1
+liblsan0:amd64	16-20260322-1ubuntu1.1
 liblsof0	4.99.4+dfsg-2build2
 libltdl7:amd64	2.5.4-9
 liblua5.3-0:amd64	5.3.6-3
@@ -1087,7 +1087,7 @@ libqpdf30:amd64	12.3.2-1
 libqqwing2v5:amd64	1.3.4-3build1
 libqrencode4:amd64	4.1.1-2build1
 libqrtr-glib0:amd64	1.2.2-2ubuntu1
-libquadmath0:amd64	16-20260322-1ubuntu1
+libquadmath0:amd64	16-20260322-1ubuntu1.1
 librabbitmq4:amd64	0.15.0-1ubuntu0.26.04.2
 libraptor2-0:amd64	2.0.16-6build1
 libraqm0:amd64	0.10.4-1
@@ -1191,7 +1191,7 @@ libssh2-1t64:amd64	1.11.1-1ubuntu0.26.04.4
 libssl3t64:amd64	3.5.5-1ubuntu3.8
 libstartup-notification0:amd64	0.12-8build1
 libstdc++-15-dev:amd64	15.2.0-16ubuntu1
-libstdc++6:amd64	16-20260322-1ubuntu1
+libstdc++6:amd64	16-20260322-1ubuntu1.1
 libstemmer0d:amd64	3.0.1-1
 libstrictures-perl	2.000006-1build1
 libsub-exporter-perl	0.990-1
@@ -1244,7 +1244,7 @@ libtraceevent1:amd64	1:1.8.7-1
 libtraceevent1-plugin:amd64	1:1.8.7-1
 libtracefs1:amd64	1.8.2-1ubuntu1
 libtry-tiny-perl	0.32-1
-libtsan2:amd64	16-20260322-1ubuntu1
+libtsan2:amd64	16-20260322-1ubuntu1.1
 libtss2-esys-3.0.2-0t64:amd64	4.1.3-6
 libtss2-mu-4.0.1-0t64:amd64	4.1.3-6
 libtss2-sys1t64:amd64	4.1.3-6
@@ -1254,7 +1254,7 @@ libtss2-tcti-mssim0t64:amd64	4.1.3-6
 libtss2-tcti-swtpm0t64:amd64	4.1.3-6
 libtumbler-1-0t64:amd64	4.20.1-1
 libtwolame0:amd64	0.4.0-2build4
-libubsan1:amd64	16-20260322-1ubuntu1
+libubsan1:amd64	16-20260322-1ubuntu1.1
 libuchardet0:amd64	0.0.8-2
 libudev1:amd64	259.9-0ubuntu0.1
 libudfread3:amd64	1.2.0-2
