@@ -54,8 +54,8 @@ console-setup-linux	1.226ubuntu1.1
 coreutils	9.4-3ubuntu6.3
 cpio	2.15+dfsg-1ubuntu2.1
 cpp	4:13.2.0-7ubuntu1
-cpp-13	13.3.0-6ubuntu2~24.04.1
-cpp-13-x86-64-linux-gnu	13.3.0-6ubuntu2~24.04.1
+cpp-13	13.3.0-6ubuntu2~24.04.2
+cpp-13-x86-64-linux-gnu	13.3.0-6ubuntu2~24.04.2
 cpp-x86-64-linux-gnu	4:13.2.0-7ubuntu1
 cron	3.0pl1-184ubuntu2
 cron-daemon-common	3.0pl1-184ubuntu2
@@ -146,8 +146,8 @@ ftp	20230507-2build3
 fuse3	3.14.0-5build1
 fwupd	2.0.20-1ubuntu2~24.04.2
 fwupd-signed	1.52+1.4-1
-gcc-13-base:amd64	13.3.0-6ubuntu2~24.04.1
-gcc-14-base:amd64	14.2.0-4ubuntu2~24.04.1
+gcc-13-base:amd64	13.3.0-6ubuntu2~24.04.2
+gcc-14-base:amd64	14.2.0-4ubuntu2~24.04.2
 gcr	3.41.2-1build3
 gcr4	4.2.0-5
 gdisk	1.0.10-1build1
@@ -313,7 +313,7 @@ libatk-bridge2.0-0t64:amd64	2.52.0-1build1
 libatk1.0-0t64:amd64	2.52.0-1build1
 libatkmm-1.6-1v5:amd64	2.28.4-1build4
 libatm1t64:amd64	1:2.5.1-5.1build1
-libatomic1:amd64	14.2.0-4ubuntu2~24.04.1
+libatomic1:amd64	14.2.0-4ubuntu2~24.04.2
 libatopology2t64:amd64	1.2.11-1ubuntu0.6
 libatspi2.0-0t64:amd64	2.52.0-1build1
 libattr1:amd64	1:2.5.2-1ubuntu0.1
@@ -456,7 +456,7 @@ libgarcon-1-0:amd64	4.18.1-1build3
 libgarcon-common	4.18.1-1build3
 libgarcon-gtk3-1-0:amd64	4.18.1-1build3
 libgbm1:amd64	25.2.8-0ubuntu0.24.04.5
-libgcc-s1:amd64	14.2.0-4ubuntu2~24.04.1
+libgcc-s1:amd64	14.2.0-4ubuntu2~24.04.2
 libgck-1-0:amd64	3.41.2-1build3
 libgck-2-2:amd64	4.2.0-5
 libgcr-4-4:amd64	4.2.0-5
@@ -485,7 +485,7 @@ libglx-mesa0:amd64	25.2.8-0ubuntu0.24.04.5
 libglx0:amd64	1.7.0-1build1
 libgmp10:amd64	2:6.3.0+dfsg-2ubuntu6.1
 libgnutls30t64:amd64	3.8.3-1.1ubuntu3.6
-libgomp1:amd64	14.2.0-4ubuntu2~24.04.1
+libgomp1:amd64	14.2.0-4ubuntu2~24.04.2
 libgpg-error-l10n	1.47-3build2.1
 libgpg-error0:amd64	1.47-3build2.1
 libgpgme11t64:amd64	1.18.0-4.1ubuntu4.1
@@ -769,7 +769,7 @@ libss2:amd64	1.47.0-2.4~exp1ubuntu4.1
 libssh-4:amd64	0.10.6-2ubuntu0.6
 libssl3t64:amd64	3.0.13-0ubuntu3.18
 libstartup-notification0:amd64	0.12-6build3
-libstdc++6:amd64	14.2.0-4ubuntu2~24.04.1
+libstdc++6:amd64	14.2.0-4ubuntu2~24.04.2
 libstemmer0d:amd64	2.2.0-4build1
 libsvtav1enc1d1:amd64	1.7.0+dfsg-2build1
 libswresample4:amd64	7:6.1.1-3ubuntu5
