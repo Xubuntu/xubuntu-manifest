@@ -105,7 +105,7 @@ dnsmasq-base	2.91-0ubuntu0.24.04.2
 doc-base	0.11.2
 docbook-xml	4.5-12
 dosfstools	4.2-1.1build1
-dpkg	1.22.6ubuntu6.6
+dpkg	1.22.6ubuntu6.7
 dracut-install	060+5-1ubuntu3.4
 e2fsprogs	1.47.0-2.4~exp1ubuntu4.1
 e2fsprogs-l10n	1.47.0-2.4~exp1ubuntu4.1
@@ -342,7 +342,7 @@ libblockdev-swap3:amd64	3.1.1-1ubuntu0.1
 libblockdev-utils3:amd64	3.1.1-1ubuntu0.1
 libblockdev3:amd64	3.1.1-1ubuntu0.1
 libbluetooth3:amd64	5.72-0ubuntu5.8
-libbpf1:amd64	1:1.3.0-2build2
+libbpf1:amd64	1:1.3.0-2ubuntu0.1
 libbpfcc:amd64	0.29.1+ds-1ubuntu7
 libbrotli1:amd64	1.1.0-2ubuntu0.1
 libbsd0:amd64	0.12.1-1build1.1
@@ -489,9 +489,9 @@ libgomp1:amd64	14.2.0-4ubuntu2~24.04.2
 libgpg-error-l10n	1.47-3build2.1
 libgpg-error0:amd64	1.47-3build2.1
 libgpgme11t64:amd64	1.18.0-4.1ubuntu4.1
-libgphoto2-6t64:amd64	2.5.31-2.1ubuntu1.2
-libgphoto2-l10n	2.5.31-2.1ubuntu1.2
-libgphoto2-port12t64:amd64	2.5.31-2.1ubuntu1.2
+libgphoto2-6t64:amd64	2.5.31-2.1ubuntu1.3
+libgphoto2-l10n	2.5.31-2.1ubuntu1.3
+libgphoto2-port12t64:amd64	2.5.31-2.1ubuntu1.3
 libgpm2:amd64	1.20.7-11
 libgraphene-1.0-0:amd64	1.10.8-3build2
 libgraphite2-3:amd64	1.3.14-2ubuntu0.24.04.1
@@ -1241,7 +1241,7 @@ xauth	1:1.1.2-1build1
 xbitmaps	1.1.1-2.2
 xcape	1.2-3build1
 xcvt	0.1.2-1build1
-xdg-dbus-proxy	0.1.5-1ubuntu0.2
+xdg-dbus-proxy	0.1.5-1ubuntu0.3
 xdg-desktop-portal	1.18.4-1ubuntu2.24.04.3
 xdg-desktop-portal-gtk	1.15.1-1build2
 xdg-user-dirs	0.18-1build1
