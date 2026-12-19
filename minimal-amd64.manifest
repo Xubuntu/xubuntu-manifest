@@ -397,8 +397,8 @@ libcups2t64:amd64	2.4.16-1ubuntu1.6
 libcupsfilters2-common	2.1.1-0ubuntu5
 libcupsfilters2t64:amd64	2.1.1-0ubuntu5
 libcupsimage2t64:amd64	2.4.16-1ubuntu1.6
-libcurl3t64-gnutls:amd64	8.18.0-1ubuntu2.8
-libcurl4t64:amd64	8.18.0-1ubuntu2.8
+libcurl3t64-gnutls:amd64	8.18.0-1ubuntu2.9
+libcurl4t64:amd64	8.18.0-1ubuntu2.9
 libdaemon0:amd64	0.14-7.1ubuntu5
 libdata-dump-perl	1.25-1
 libdatrie1:amd64	0.2.14-1
@@ -790,10 +790,10 @@ libswresample6:amd64	7:8.0.1-3ubuntu2
 libsystemd-shared:amd64	259.9-0ubuntu0.1
 libsystemd0:amd64	259.9-0ubuntu0.1
 libtag2:amd64	2.2.1-3
-libtalloc2:amd64	2:2.4.3+samba4.23.6+dfsg-1ubuntu2.4
+libtalloc2:amd64	2:2.6.0+samba4.23.6+dfsg-1ubuntu2.8
 libtasn1-6:amd64	4.21.0-2
 libtcl8.6:amd64	8.6.17+dfsg-1build1
-libtdb1:amd64	2:1.4.14+samba4.23.6+dfsg-1ubuntu2.4
+libtdb1:amd64	2:1.4.14+samba4.23.6+dfsg-1ubuntu2.8
 libteamdctl0:amd64	1.31-1build4
 libtext-charwidth-perl:amd64	0.04-11build4
 libtext-iconv-perl:amd64	1.7-8.1
@@ -861,7 +861,7 @@ libwayland-client0:amd64	1.24.0-2
 libwayland-cursor0:amd64	1.24.0-2
 libwayland-egl1:amd64	1.24.0-2
 libwayland-server0:amd64	1.24.0-2
-libwbclient0:amd64	2:4.23.6+dfsg-1ubuntu2.4
+libwbclient0:amd64	2:4.23.6+dfsg-1ubuntu2.8
 libwebkitgtk-6.0-4:amd64	2.52.6-0ubuntu0.26.04.2
 libwebp7:amd64	1.5.0-0.1build1
 libwebpdemux2:amd64	1.5.0-0.1build1
