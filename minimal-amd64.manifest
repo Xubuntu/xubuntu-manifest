@@ -440,7 +440,7 @@ libevdev2:amd64	1.13.6+dfsg-1
 libexif12:amd64	0.6.25-2ubuntu0.1
 libexo-2-0:amd64	4.20.0-1build1
 libexo-common	4.20.0-1build1
-libexpat1:amd64	2.7.4-1ubuntu0.5
+libexpat1:amd64	2.7.4-1ubuntu0.6
 libext2fs2t64:amd64	1.47.2-3ubuntu4
 libextutils-depends-perl	0.8002-1
 libfastjson4:amd64	1.2304.0-2build1
