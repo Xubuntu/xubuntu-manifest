@@ -1719,7 +1719,7 @@ spice-vdagent	0.23.0-1ubuntu0.1
 squashfs-tools	1:4.7.5-1
 ssl-cert	1.1.3ubuntu2
 strace	6.19+ds-0ubuntu5
-sudo	1.9.17p2-1ubuntu3.3
+sudo	1.9.17p2-1ubuntu3.4
 sudo-common	1.2ubuntu
 sudo-rs	0.2.13-0ubuntu1.3
 synaptic	0.91.7build1
