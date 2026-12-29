@@ -383,8 +383,8 @@ libcups2t64:amd64	2.4.7-1.2ubuntu7.17
 libcupsfilters2-common	2.0.0-0ubuntu7.2
 libcupsfilters2t64:amd64	2.0.0-0ubuntu7.2
 libcupsimage2t64:amd64	2.4.7-1.2ubuntu7.17
-libcurl3t64-gnutls:amd64	8.5.0-2ubuntu10.17
-libcurl4t64:amd64	8.5.0-2ubuntu10.17
+libcurl3t64-gnutls:amd64	8.5.0-2ubuntu10.18
+libcurl4t64:amd64	8.5.0-2ubuntu10.18
 libdaemon0:amd64	0.14-7.1ubuntu4
 libdata-dump-perl	1.25-1
 libdatrie1:amd64	0.2.13-3build1
@@ -1166,7 +1166,7 @@ spice-vdagent	0.22.1-4ubuntu0.1
 squashfs-tools	1:4.6.1-1build1
 ssl-cert	1.1.2ubuntu1
 strace	6.8-0ubuntu2
-sudo	1.9.15p5-3ubuntu5.24.04.5
+sudo	1.9.15p5-3ubuntu5.24.04.6
 synaptic	0.91.3build4
 sysstat	12.6.1-2
 systemd	255.4-1ubuntu8.19
