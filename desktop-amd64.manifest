@@ -86,9 +86,9 @@ cpp-x86-64-linux-gnu	4:15.2.0-5ubuntu1
 cracklib-runtime	2.9.6-5.2build3
 cron	3.0pl1-200ubuntu1
 cron-daemon-common	3.0pl1-200ubuntu1
-cryptsetup	2:2.8.4-1ubuntu4
-cryptsetup-bin	2:2.8.4-1ubuntu4
-cryptsetup-initramfs	2:2.8.4-1ubuntu4
+cryptsetup	2:2.8.4-1ubuntu4.1
+cryptsetup-bin	2:2.8.4-1ubuntu4.1
+cryptsetup-initramfs	2:2.8.4-1ubuntu4.1
 cups	2.4.16-1ubuntu1.6
 cups-browsed	2.1.1-0ubuntu3
 cups-bsd	2.4.16-1ubuntu1.6
@@ -565,7 +565,7 @@ libcrack2:amd64	2.9.6-5.2build3
 libcrypt-dev:amd64	1:4.5.1-1
 libcrypt-urandom-perl	0.55-1
 libcrypt1:amd64	1:4.5.1-1
-libcryptsetup12:amd64	2:2.8.4-1ubuntu4
+libcryptsetup12:amd64	2:2.8.4-1ubuntu4.1
 libctf-nobfd0:amd64	2.46-3ubuntu2.2
 libctf0:amd64	2.46-3ubuntu2.2
 libcups2t64:amd64	2.4.16-1ubuntu1.6
@@ -865,7 +865,7 @@ libjson-c5:amd64	0.18+ds-3
 libjson-glib-1.0-0:amd64	1.10.8+ds-2
 libjson-glib-1.0-common	1.10.8+ds-2
 libjson-maybexs-perl	1.004008-1
-libjxl0.11:amd64	0.11.1-6ubuntu4.4
+libjxl0.11:amd64	0.11.1-6ubuntu4.5
 libk5crypto3:amd64	1.22.1-2ubuntu4.4
 libkeybinder-3.0-0:amd64	0.3.2-1.1build3
 libkeyutils1:amd64	1.6.3-6ubuntu3
@@ -1182,7 +1182,7 @@ libspeechd-module0:amd64	0.12.1-2ubuntu1
 libspeechd2:amd64	0.12.1-2ubuntu1
 libspeex1:amd64	1.2.1-3ubuntu0.26.04.1
 libspeexdsp1:amd64	1.2.1-3build1
-libsqlite3-0:amd64	3.46.1-9ubuntu0.5
+libsqlite3-0:amd64	3.46.1-9ubuntu0.7
 libsratom-0-0:amd64	0.6.20-1
 libsrt1.5-gnutls:amd64	1.5.4-3
 libss2:amd64	1.47.2-3ubuntu4
@@ -1688,7 +1688,7 @@ rhythmbox-plugins	3.4.9-3ubuntu3
 ristretto	0.13.4-1
 rpcsvc-proto	1.4.3-1build1
 rsync	3.5.2+ds1-2ubuntu0.26.04.1
-rsyslog	8.2512.0-1ubuntu4.5
+rsyslog	8.2512.0-1ubuntu4.6
 rtkit	0.14-1ubuntu0.1
 rust-coreutils	0.10.0-1ubuntu2~26.04.2
 samba-libs:amd64	2:4.23.6+dfsg-1ubuntu2.8
