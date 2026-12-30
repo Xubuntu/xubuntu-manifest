@@ -83,9 +83,9 @@ cpp-x86-64-linux-gnu	4:13.2.0-7ubuntu1
 cracklib-runtime	2.9.6-5.1build2
 cron	3.0pl1-184ubuntu2
 cron-daemon-common	3.0pl1-184ubuntu2
-cryptsetup	2:2.7.0-1ubuntu4.2
-cryptsetup-bin	2:2.7.0-1ubuntu4.2
-cryptsetup-initramfs	2:2.7.0-1ubuntu4.2
+cryptsetup	2:2.7.0-1ubuntu4.4
+cryptsetup-bin	2:2.7.0-1ubuntu4.4
+cryptsetup-initramfs	2:2.7.0-1ubuntu4.4
 cups	2.4.7-1.2ubuntu7.17
 cups-browsed	2.0.0-0ubuntu10.3
 cups-bsd	2.4.7-1.2ubuntu7.17
@@ -549,7 +549,7 @@ libcpanel-json-xs-perl:amd64	4.37-1ubuntu0.2
 libcrack2:amd64	2.9.6-5.1build2
 libcrypt-dev:amd64	1:4.4.36-4build1
 libcrypt1:amd64	1:4.4.36-4build1
-libcryptsetup12:amd64	2:2.7.0-1ubuntu4.2
+libcryptsetup12:amd64	2:2.7.0-1ubuntu4.4
 libctf-nobfd0:amd64	2.42-4ubuntu2.12
 libctf0:amd64	2.42-4ubuntu2.12
 libcups2t64:amd64	2.4.7-1.2ubuntu7.17
@@ -1158,7 +1158,7 @@ libspeechd2:amd64	0.12.0~rc2-2build3
 libspeex1:amd64	1.2.1-2ubuntu2.24.04.2
 libspeexdsp1:amd64	1.2.1-1ubuntu3
 libsphinxbase3t64:amd64	0.8+5prealpha+1-17build2
-libsqlite3-0:amd64	3.45.1-1ubuntu2.12
+libsqlite3-0:amd64	3.45.1-1ubuntu2.15
 libsratom-0-0:amd64	0.6.16-1build1
 libsrt1.5-gnutls:amd64	1.5.3-1build2
 libss2:amd64	1.47.0-2.4~exp1ubuntu4.1
@@ -1648,7 +1648,7 @@ rhythmbox-plugins	3.4.7-2ubuntu6
 ristretto	0.13.1-1build2
 rpcsvc-proto	1.4.2-0ubuntu7
 rsync	3.2.8-0ubuntu0.24.04.2
-rsyslog	8.2312.0-3ubuntu9.7
+rsyslog	8.2312.0-3ubuntu9.8
 rtkit	0.13-5build1
 samba-libs:amd64	2:4.19.5+dfsg-4ubuntu9.12
 sane-airscan	0.99.29-0ubuntu4
